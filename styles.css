@@ -1,0 +1,25 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* центр по горизонтали */
+  align-items: center;     /* центр по вертикали */
+  background: linear-gradient(135deg, #ff9a9e 0%, #fcb69f 50%, #fad0c4 100%);
+  font-family: Arial, sans-serif;
+}
+
+
+.gradient-box {
+  width: 50%;
+  height: 80%; 
+  background: radial-gradient(circle at center, #84fab0, #8fd3f4); /* центральный градиент */
+  border-radius: 20px;
+  box-shadow: 0 0 50px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+
+.gradient-box:hover {
+  transform: scale(1.05);
+}
